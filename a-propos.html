@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos | MABAGENCY</title>
+<meta name="claude:search" content="Page à propos d'un studio de communication et de graphisme : l'équipe, les valeurs, la façon de travailler en étapes et les coulisses en photos. Même style éditorial vert et rose que la page d'accueil, avec grands titres serrés et dégradé flou en tête de page. Page équipe et valeurs d'agence créative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.ab-hero .panel{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end}
+.ab-hero .lab{font-weight:600;color:var(--g2);display:block;margin-bottom:14px}
+.ab-hero h1{font-size:clamp(46px,7vw,110px)}
+.ab-hero .say{font-weight:600;font-size:clamp(20px,2vw,26px);line-height:1.35;margin:26px 0 0;max-width:30ch}
+.ab-hero .say b{color:var(--g2)}
+.ab-hero figure{margin:0;align-self:center}
+.ab-hero figure img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:min(100%,420px);margin-left:auto;transform:rotate(2deg);box-shadow:0 24px 50px -24px #1d5b3a80}
+@media(max-width:850px){.ab-hero .panel{grid-template-columns:1fr}.ab-hero figure img{margin:0;width:100%}}
+
+
+.manif{background:var(--g);color:var(--w)}
+.manif .big{font-size:clamp(34px,5vw,76px);max-width:18ch}
+.manif .big span{color:var(--p)}
+.manif p.txt{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:34px 0 0;opacity:.92}
+
+.h2{font-size:clamp(44px,6.4vw,100px)}
+.vals{margin-top:36px}
+.val{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px 40px;border-top:2px solid #1d5b3a26;padding:34px 0;align-items:start}
+.val:last-child{border-bottom:2px solid #1d5b3a26}
+.val h3{font-size:clamp(32px,4vw,58px)}
+.val h3 .n{display:block;font-size:15px;font-weight:600;color:var(--p);letter-spacing:0;margin-bottom:10px}
+.val blockquote{margin:0;font-weight:800;letter-spacing:-.03em;font-size:clamp(22px,2.2vw,32px);line-height:1.15}
+.val p{margin:12px 0 0;font-size:17px;max-width:56ch}
+@media(max-width:800px){.val{grid-template-columns:1fr}}
+
+.team{background:var(--p2)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:36px;align-items:stretch}
+.tgrid figure{margin:0;border-radius:24px;overflow:hidden}
+.tgrid figure img{width:100%;height:100%;object-fit:cover;object-position:center 30%;aspect-ratio:1/1}
+.mate{background:var(--g);color:var(--w);border-radius:24px;padding:30px;display:flex;align-items:flex-end}
+.mate+.mate{background:var(--p);color:var(--g)}
+.mate h3::after{content:".";color:var(--p)}
+.mate+.mate h3::after{color:var(--w)}
+.mate h3{font-size:clamp(36px,4vw,56px)}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr 1fr}.tgrid figure{grid-column:span 2}}
+@media(max-width:520px){.tgrid{grid-template-columns:1fr}.tgrid figure{grid-column:auto}}
+
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--g);padding-top:18px;font-weight:800;letter-spacing:-.03em;font-size:clamp(20px,1.8vw,26px);line-height:1.1}
+.steps li::before{content:"0" counter(s);display:block;color:var(--p);font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:10px}
+.steps li:last-child{border-color:var(--p)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.inside{background:var(--g);color:var(--w)}
+.inside .h2 span{color:var(--p)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
+.gal figure{margin:0;position:relative;border-radius:20px;overflow:hidden}
+.gal figure:nth-child(1){grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.gal figure:not(:first-child) img{aspect-ratio:1}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--w);color:var(--g);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.cta{background:var(--p);text-align:left}
+.cta h2{font-size:clamp(38px,5.6vw,84px);max-width:14ch;margin-bottom:36px}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="index.html" aria-label="MABAGENCY, accueil"><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></a>
+  <nav aria-label="Menu principal"><a href="index.html#services">LES SERVICES</a><a href="index.html#portfolio">PORTFOLIO</a><a class="on" href="a-propos.html" aria-current="page">À PROPOS</a><a href="tarifs.html">EXTRAIT DE TARIFS</a></nav>
+  <div class="right"><a class="ct" href="index.html#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a></div>
+ </div>
+</header>
+
+<main>
+<section class="hero ab-hero">
+ <div class="panel"><img class="stk hm" src="assets/stk/heart.svg" alt="" aria-hidden="true" style="right:36%;top:24%;--r:12deg">
+  <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div>
+   <span class="lab">À PROPOS</span>
+   <h1>Les filles de mabagency<span class="dot">.</span></h1>
+   <p class="say">on nous appelle <b>Élise et Marie-Aure</b>, on nous appelle aussi les filles de mabagency, mais surtout appelez-nous pour votre com’</p>
+  </div>
+  <figure><img src="assets/insta/elise-marie-aure.jpg" alt="Élise et Marie-Aure" width="536" height="714"></figure>
+ </div>
+</section>
+
+
+<section class="manif pad"><img class="stk big" src="assets/stk/cat.svg" alt="" aria-hidden="true" style="right:10%;bottom:18%;--r:-8deg">
+ <p class="big">Studio engagé de <span>communication &amp; graphisme</span></p>
+ <p class="txt">Nous accompagnons les marques, les talents et les projets qui ont quelque chose à dire : de la stratégie jusqu’au dernier fichier livré, avec la même exigence et beaucoup d’enthousiasme.</p>
+</section>
+
+<section class="pad" id="valeurs"><img class="stk" src="assets/stk/heart-g.svg" alt="" aria-hidden="true" style="right:var(--pad);top:clamp(50px,6vw,90px);--r:10deg">
+ <h2 class="h2">NOS VALEURS<span class="dot">.</span></h2>
+ <div class="vals">
+  <div class="val"><h3><span class="n">01</span>ENGAGÉES</h3><div><blockquote>Studio engagé 🌱</blockquote><p>Nous choisissons nos projets avec le cœur et mettons notre savoir-faire au service des causes qui comptent pour nous, à commencer par la cause animale.</p></div></div>
+  <div class="val"><h3><span class="n">02</span>CONCRÈTES</h3><div><blockquote>On préfère les chiffres aux grands discours.</blockquote><p>Et si vous préférez le concret aux termes marketing : naming, logo, charte graphique, photo, vidéo, webdesign, communication de lancement…</p></div></div>
+  <div class="val"><h3><span class="n">03</span>ACCESSIBLES</h3><div><blockquote>J’ai à cœur de pouvoir accompagner les petites marques dans leur développement.</blockquote><p>Nous leur proposons des tarifications spéciales.</p></div></div>
+  <div class="val"><h3><span class="n">04</span>SUR-MESURE</h3><div><blockquote>Un devis qui tient compte du projet mais également de votre budget.</blockquote><p>La plupart de nos tarifs sont établis sur devis. N’hésitez pas à nous contacter pour que l’on parle de votre besoin !</p></div></div>
+ </div>
+</section>
+
+<section class="team pad" id="equipe"><img class="stk" src="assets/stk/paw.svg" alt="" aria-hidden="true" style="right:var(--pad);top:clamp(46px,6vw,86px);--r:-14deg">
+ <h2 class="h2">L’ÉQUIPE<span class="dot">.</span></h2>
+ <div class="tgrid">
+  <figure><img src="assets/insta/elise-marie-aure.jpg" alt="Élise et Marie-Aure" loading="lazy" width="536" height="714"></figure>
+  <article class="mate"><h3>Marie-Aure</h3></article>
+  <article class="mate"><h3>Élise</h3></article>
+ </div>
+</section>
+
+<section class="pad" id="methode">
+ <h2 class="h2">COMMENT ON TRAVAILLE<span class="dot">.</span></h2>
+ <ol class="steps">
+  <li>Questionnaire</li><li>Moodboard</li><li>Proposition de 2 concepts</li><li>3 aller-retour d’ajustements</li><li>Livraison des fichiers print et web</li>
+ </ol>
+</section>
+
+<section class="inside pad"><img class="stk" src="assets/stk/dog.svg" alt="" aria-hidden="true" style="right:var(--pad);top:clamp(46px,6vw,86px);--r:8deg">
+ <h2 class="h2">INSIDE<span>.</span></h2>
+ <div class="gal">
+  <figure><img src="assets/insta/montage.jpg" alt="Montage vidéo en cours" loading="lazy"></figure>
+  <figure><img src="assets/insta/mars-petcare-gala.jpg" alt="Charity gala Mars Petcare" loading="lazy"><figcaption>Le charity gala de l’année</figcaption></figure>
+  <figure><img src="assets/insta/paris-gare-du-nord.jpg" alt="Paris, vue sur la gare du Nord" loading="lazy"></figure>
+  <figure><img src="assets/insta/tabobine-panic-room.jpg" alt="Tabobine x Panic Room" loading="lazy"><figcaption>Tabobine x Panic Room</figcaption></figure>
+  <figure><img src="assets/insta/chiot.jpg" alt="Un chiot dans les bras" loading="lazy"></figure>
+ </div>
+</section>
+
+<section class="cta pad">
+ <div class="ctwrap"><div>
+ <h2>ON DISCUTE DE VOS BESOINS ?</h2>
+ <div class="row">
+  <a class="btn fill" href="index.html#contact">Nous écrire <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="btn" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a>
+ </div>
+</div><figure class="ct-img"><img class="stk" src="assets/stk/heart-g.svg" alt="" aria-hidden="true" style="left:-34px;top:-30px;--r:-14deg"><img src="assets/insta/chien-bullterrier.jpg" alt="Élise et Marie-Aure avec un chien" loading="lazy"></figure></div>
+</section>
+</main>
+
+<footer>
+ <div class="ft">
+  <div><a href="mailto:marieaure@mabagency.fr">marieaure@mabagency.fr</a><a href="tel:+33671500410">06.71.50.04.10</a><span>PARIS / PUTEAUX</span></div>
+  <div><a href="index.html">HOME</a><a href="a-propos.html">À PROPOS</a><a href="tarifs.html">TARIFS</a></div>
+ </div>
+ <div class="word"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crisp" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.4"/><feComponentTransfer><feFuncA type="linear" slope="7" intercept="-3"/></feComponentTransfer><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .988 0 0 0 1 0"/></filter></svg><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></div>
+</footer>
+</body>
+</html>

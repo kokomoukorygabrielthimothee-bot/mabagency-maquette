@@ -1,0 +1,153 @@
+
+:root{color-scheme:light;--g:#1d5b3a;--g2:#2f9b57;--p:#f39bc5;--p2:#fde4ef;--w:#fffafc;--pad:clamp(18px,2.4vw,34px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--w);color:var(--g);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.big{font-weight:800;letter-spacing:-.045em;line-height:.98;margin:0}
+section{position:relative}
+.pad{padding:clamp(52px,6.5vw,92px) var(--pad)}
+.dot{color:var(--p)}
+:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+
+/* barre de navigation */
+header{position:fixed;inset:0 0 auto;z-index:40;background:#fffafcf2;backdrop-filter:blur(10px);border-bottom:1.5px solid #1d5b3a22}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:14px var(--pad)}
+.bar .logo{justify-self:start}
+.bar .right{justify-self:end;display:flex;gap:8px;align-items:center}
+.bar .ct{flex:none;border:2px solid var(--g);text-decoration:none;font-weight:600;font-size:15px;border-radius:99px;padding:9px 18px;transition:background .2s,color .2s}
+.bar .ct:hover{background:var(--g);color:var(--w)}
+.logo{display:flex;flex:none}
+.logo img{height:20px;width:auto}
+.bar nav{display:flex;justify-content:center;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px;white-space:nowrap}
+.bar nav a:hover{background:var(--p2)}
+.bar nav a.on{background:var(--g);color:var(--w)}
+.bar .cta{flex:none;background:var(--g);color:var(--w);text-decoration:none;font-weight:600;font-size:15px;border-radius:99px;padding:11px 20px;transition:background .2s,color .2s}
+.bar .cta:hover{background:var(--p);color:var(--g)}
+@media(max-width:900px){.bar{grid-template-columns:auto 1fr;gap:8px 14px}.bar nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;margin:0 -10px}}
+
+/* hero */
+.hero{padding:0}
+.panel{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:130px var(--pad) clamp(40px,6vh,70px);background:var(--p2)}
+.blobs{position:absolute;inset:-20%;filter:blur(80px);z-index:0}
+.blobs i{position:absolute;border-radius:50%;animation:float 14s ease-in-out infinite alternate}
+.blobs i:nth-child(1){width:55%;height:60%;left:0;top:10%;background:var(--p)}
+.blobs i:nth-child(2){width:45%;height:55%;right:0;top:0;background:#9ed9b0;animation-delay:-4s}
+.blobs i:nth-child(3){width:40%;height:45%;left:38%;bottom:0;background:#f7b6d4;animation-delay:-8s}
+.blobs i:nth-child(4){width:30%;height:40%;right:5%;bottom:5%;background:var(--g2);opacity:.55;animation-delay:-2s}
+@keyframes float{to{transform:translate(8%,10%) scale(1.15)}}
+.panel>*:not(.blobs):not(.badge):not(.stk){position:relative;z-index:1}
+.hero .dot{color:var(--g2)}
+.hero h1{font-size:clamp(52px,9vw,140px);letter-spacing:-.055em}
+.hero .big{font-size:clamp(28px,4vw,60px);max-width:16ch;margin-top:18px}
+.hero .big em{font-style:normal;color:var(--g2)}
+.badge{position:absolute;right:var(--pad);top:clamp(110px,16vh,150px);z-index:2;width:clamp(110px,11vw,150px);aspect-ratio:1;border-radius:50%;background:var(--p);display:grid;place-items:center;text-decoration:none;transition:transform .3s}
+.badge:hover{transform:scale(1.07)}
+.badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
+.badge b{position:absolute;font-size:28px;color:var(--g)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marq{background:var(--p);overflow:hidden;padding:18px 0}
+.marq .row{display:flex;width:max-content;animation:slide 26s linear infinite}
+.marq .row>span{font-weight:800;letter-spacing:-.04em;font-size:clamp(26px,3.4vw,46px);padding-right:.6em;white-space:nowrap}
+.marq i{font-style:normal;color:var(--w)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services */
+.services{background:var(--g);color:var(--w)}
+.services h2,.pf h2{font-size:clamp(54px,9vw,140px)}
+#srv{margin-top:36px}
+.srv{border-top:2px solid #fffafc33;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px 40px;padding:26px 0;align-items:start}
+.srv:last-child{border-bottom:2px solid #fffafc33}
+.srv h3{font-size:clamp(34px,4.6vw,66px);transition:color .25s}
+.srv:hover h3{color:var(--p)}
+.srv .n{font-weight:600;font-size:15px;color:var(--p);display:block;margin-bottom:10px;letter-spacing:0}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills span{border:1.5px solid currentColor;border-radius:99px;padding:10px 20px;font-weight:500;font-size:16px;transition:background .2s,color .2s}
+.pills span:hover{background:var(--p);color:var(--g);border-color:var(--p)}
+.pills small{display:block;font-size:14px;opacity:.75}
+@media(max-width:800px){.srv{grid-template-columns:1fr}}
+
+/* vrac */
+.vrac .lab{font-weight:600;color:var(--g2);margin-bottom:22px;display:block}
+.vrac .big{font-size:clamp(30px,4.4vw,64px);max-width:18ch}
+.vrac .big .pk{color:var(--p)}
+.list{margin:34px 0 30px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 0;font-weight:800;letter-spacing:-.04em;font-size:clamp(24px,2.8vw,40px);line-height:1.2}
+.list li::after{content:"·";color:var(--p);margin:0 .35em}
+.list li:last-child::after{content:""}
+.list li{transition:color .2s}
+.list li:hover{color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;border:2px solid var(--g);border-radius:99px;padding:12px 28px;text-decoration:none;font:600 17px "Hanken Grotesk",sans-serif;background:none;color:var(--g);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--g);color:var(--w)}
+.btn.fill{background:var(--g);color:var(--w)}
+.btn.fill:hover{background:var(--w);color:var(--g);border-color:var(--w)}
+.btn svg{width:20px;height:20px}
+
+/* portfolio */
+.pf{background:var(--g);color:var(--w)}
+.pf .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.feat{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;margin-top:36px;background:var(--p2);color:var(--g);border-radius:28px;padding:14px;text-decoration:none}
+.feat .main{border-radius:18px;overflow:hidden}
+.feat .main img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .8s}
+.feat:hover .main img{transform:scale(1.03)}
+.feat .side{display:flex;flex-direction:column;gap:14px;padding:14px 12px 6px}
+.feat .tag{align-self:flex-start;background:var(--p);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+.feat h3{font-size:clamp(40px,5vw,80px)}
+.feat .url{font-weight:600;color:var(--g2);display:inline-flex;align-items:center;gap:8px}
+.feat .url svg{width:18px;height:18px}
+.feat .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:auto}
+.feat .thumbs img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
+.grid4 figure{margin:0}
+.grid4 .ph{border-radius:20px;overflow:hidden;background:var(--p2)}
+.grid4 img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .8s}
+.grid4 figure:hover img{transform:scale(1.05)}
+.grid4 figcaption{display:flex;gap:10px;margin-top:12px;font-weight:600;font-size:16px;line-height:1.25}
+.grid4 figcaption b{color:var(--p);font-weight:600}
+@media(max-width:900px){.feat{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* clients */
+.cl{padding:40px 0;border-top:1.5px solid #1d5b3a22}
+.cl p{margin:0 var(--pad) 26px;font-weight:600;color:var(--g2)}
+.logos{overflow:hidden;mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.logos .row{display:flex;align-items:center;width:max-content;background:var(--w);animation:slide 32s linear infinite}
+.logos:hover .row{animation-play-state:paused}
+.logos a{flex:none;width:200px;height:110px;margin-right:40px;display:grid;place-items:center}
+.logos img{max-width:100%;max-height:100px;object-fit:contain;mix-blend-mode:multiply}
+
+/* contact */
+.contact{background:var(--p)}
+.contact h2{font-size:clamp(38px,5.6vw,84px);max-width:14ch}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;margin-top:40px;align-items:end}
+form{display:grid;gap:22px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,textarea{font:500 19px "Hanken Grotesk",sans-serif;color:var(--g);background:transparent;border:0;border-bottom:2px solid var(--g);padding:10px 0;width:100%;border-radius:0}
+input:focus,textarea:focus{outline:0;border-bottom-color:var(--w)}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-self:start;margin-top:8px}
+.coords a,.coords p{display:block;font-weight:800;letter-spacing:-.04em;font-size:clamp(22px,2.1vw,34px);line-height:1.15;text-decoration:none;margin:0;overflow-wrap:anywhere}
+.coords a:hover{color:var(--w)}
+@media(max-width:800px){.cg{grid-template-columns:1fr}}
+.ctwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.42fr);gap:clamp(30px,5vw,80px);align-items:center}
+.ct-img{margin:0}
+.ct-img img:not(.stk){width:100%;aspect-ratio:5/6;object-fit:cover;object-position:center bottom;border-radius:28px;transform:rotate(2.5deg);box-shadow:0 30px 60px -30px #1d5b3a99;border:6px solid var(--w)}
+@media(max-width:800px){.ctwrap{grid-template-columns:1fr}.ct-img{max-width:360px}}
+
+/* footer */
+footer{background:var(--g);color:var(--w);padding:60px var(--pad) 0;overflow:hidden}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-weight:500}
+.ft a{text-decoration:none}.ft a:hover{color:var(--p)}
+.ft div{display:grid;gap:4px;align-content:start}
+.word{margin:50px 0 0;padding-bottom:clamp(30px,4vw,56px)}
+.word img{width:100%;filter:url(#crisp)}
+/* stickers */
+.stk{position:absolute;z-index:3;width:clamp(64px,7vw,110px);height:auto;rotate:var(--r,0deg);filter:drop-shadow(0 10px 14px #1d5b3a38);transition:scale .35s cubic-bezier(.3,1.6,.5,1),rotate .35s cubic-bezier(.3,1.6,.5,1);animation:bob 4.5s ease-in-out infinite alternate}
+.stk.big{width:clamp(100px,12vw,180px)}
+.stk:hover{scale:1.15;rotate:calc(var(--r,0deg)*-1)}
+@keyframes bob{to{translate:0 -10px}}
+.ct-img{position:relative}
+@media(max-width:700px){.stk,.stk.big{width:58px}.stk.hm{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

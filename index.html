@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MABAGENCY | agence de communication</title>
+<meta name="claude:search" content="Proposition de refonte de la page d'accueil d'un studio de communication et de graphisme : bienvenue, services, liste des prestations, portfolio, clients et contact. Style éditorial très typographique, grands titres serrés, sections pleine couleur vert et rose, étiquettes arrondies et pastille tournante. Maquette de site vitrine d'agence créative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="#accueil" aria-label="MABAGENCY, accueil"><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></a>
+  <nav aria-label="Menu principal"><a href="#services">LES SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="a-propos.html">À PROPOS</a><a href="tarifs.html">EXTRAIT DE TARIFS</a></nav>
+  <div class="right"><a class="ct" href="#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a></div>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+ <div class="panel"><img class="stk big" src="assets/stk/cat.svg" alt="" aria-hidden="true" style="right:14%;bottom:12%;--r:-9deg"><img class="stk hm" src="assets/stk/heart.svg" alt="" aria-hidden="true" style="right:31%;top:26%;--r:14deg">
+ <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <h1>BIENVENUE<span class="dot">.</span></h1>
+ <p class="big">Studio engagé de <em>communication &amp; graphisme</em></p>
+ <a class="badge" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide" aria-label="Devis rapide">
+  <svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="c" d="M80 80m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text fill="#1d5b3a" font-family="Hanken Grotesk" font-weight="800" font-size="17"><textPath href="#c" textLength="350" lengthAdjust="spacing">DEVIS RAPIDE. DEVIS RAPIDE.</textPath></text></svg>
+  <b aria-hidden="true">↗</b>
+ </a>
+ </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="row" id="marq"></div></div>
+
+<section class="services pad" id="services"><img class="stk" src="assets/stk/paw.svg" alt="" aria-hidden="true" style="right:var(--pad);top:clamp(40px,6vw,84px);--r:16deg">
+ <h2>LES SERVICES<span class="dot">.</span></h2>
+ <div id="srv"></div>
+</section>
+
+<section class="vrac pad"><img class="stk big" src="assets/stk/dog.svg" alt="" aria-hidden="true" style="right:9%;top:16%;--r:10deg">
+ <span class="lab">EN VRAC</span>
+ <p class="big">ET SI VOUS PRÉFÉREZ LE <span class="pk">CONCRET</span> AUX TERMES MARKETING</p>
+ <ul class="list" id="list"></ul>
+ <a class="btn" href="tarifs.html">EXTRAIT DE TARIFS <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</section>
+
+<section class="pf pad" id="portfolio"><img class="stk" src="assets/stk/heart.svg" alt="" aria-hidden="true" style="right:var(--pad);top:clamp(50px,6vw,96px);--r:-12deg">
+ <h2>PORTFOLIO<span class="dot">.</span></h2>
+ <a class="feat" href="https://www.veteden.fr/" target="_blank" rel="noopener">
+  <div class="main"><img src="assets/veteden/ve1.jpg" alt="Page d’accueil du site Vet’Eden" width="1461" height="715"></div>
+  <div class="side">
+   <span class="tag">À la une</span>
+   <h3>Vet’Eden<span class="dot">.</span></h3>
+   <span class="url">veteden.fr <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+   <div class="thumbs"><img src="assets/veteden/ve2.jpg" alt="" loading="lazy"><img src="assets/veteden/ve3.jpg" alt="" loading="lazy"><img src="assets/veteden/ve4.jpg" alt="" loading="lazy"></div>
+  </div>
+ </a>
+ <div class="grid4" id="shots"></div>
+</section>
+
+
+<section class="contact pad" id="contact">
+ <div class="ctwrap"><div>
+ <h2>ON DISCUTE DE VOS BESOINS ?</h2>
+ <div class="cg">
+  <form id="form">
+   <label>Nom<input id="f-nom" autocomplete="name" required></label>
+   <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
+   <label>Message<textarea id="f-msg" required></textarea></label>
+   <button class="btn fill" type="submit">Envoyer <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </form>
+  <div class="coords">
+   <a href="mailto:marieaure@mabagency.fr">marieaure@mabagency.fr</a>
+   <a href="tel:+33671500410">06.71.50.04.10</a>
+   <p>PARIS / PUTEAUX</p>
+  </div>
+ </div>
+ </div><figure class="ct-img"><img class="stk" src="assets/stk/cat-g.svg" alt="" aria-hidden="true" style="left:-34px;top:-34px;--r:-14deg"><img src="assets/insta/chien-bullterrier.jpg" alt="Élise et Marie-Aure avec un chien" loading="lazy"></figure></div>
+</section>
+<section class="cl" id="clients">
+ <p>ILS NOUS FONT CONFIANCE</p>
+ <div class="logos"><div class="row" id="logos"></div></div>
+</section>
+</main>
+
+<footer>
+ <div class="ft">
+  <div><a href="mailto:marieaure@mabagency.fr">marieaure@mabagency.fr</a><a href="tel:+33671500410">06.71.50.04.10</a><span>PARIS / PUTEAUX</span></div>
+  <div><a href="#accueil">HOME</a><a href="a-propos.html">À PROPOS</a><a href="tarifs.html">TARIFS</a></div>
+ </div>
+ <div class="word"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crisp" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.4"/><feComponentTransfer><feFuncA type="linear" slope="7" intercept="-3"/></feComponentTransfer><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .988 0 0 0 1 0"/></filter></svg><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+
+const services=[
+ ['BRAND STRATEGY',['Conseil / Audit','Identité de marque','Plan de communication','Stratégie éditoriale','Direction artistique']],
+ ['BRAND CONTENT',['Stratégie digitale','Création contenu média sociaux','Social media management','Community management','Production de podcast','Production support digital/print']],
+ ['GRAPHISME',['Identité visuelle','Création print :<small>magazine, flyer, affiche, PLV, jaquette...</small>','Création digitale :<small>dossier/communiqué de presse, newsletter, emailing...</small>']],
+ ['TALENT MANAGEMENT',['Représentation de talent','Négociation des contrats','Gestion des partenariats','Recherche de partenariats','Conseil dans le choix des collaborations']]
+];
+$('srv').innerHTML=services.map(([t,l],i)=>`<div class="srv"><h3><span class="n">0${i+1}</span>${t}</h3><div class="pills">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+$('list').innerHTML=['Naming &amp; baseline','Logo','Charte graphique','Graphisme','Photo / Vidéo','Edition / Rédaction','Webdesign','Conseil en communication','Communication de lancement','Evénementiel'].map(x=>`<li>${x}</li>`).join('');
+
+const m=services.map(s=>`<span>${s[0]} <i>●</i></span>`).join('');
+$('marq').innerHTML=m+m+m+m;
+
+const caps={2:'sirius rose',5:'logo maison poète',7:'New jaquette TRACK sans étiquette',9:'Jaquette QECQVA',10:'Jaquette - Nos premières fois by CCD',11:"Jaquette - She's Mercedes by Mercedes",12:'Jaquette - Décoiffé.e.s by Leonor Greyl'};
+const png=[2,8,9,10,13,14,15,17,19,22,24,25];
+const sel=[11,12,2,10];
+$('shots').innerHTML=sel.map((n,i)=>`<figure><div class="ph"><img src="assets/site/p${String(n).padStart(2,'0')}.${png.includes(n)?'png':'jpg'}" alt="${caps[n]}" loading="lazy"></div><figcaption><b>0${i+1}</b>${caps[n]}</figcaption></figure>`).join('');
+
+const cl=[['poulot','Poulot Éditions','https://pouloteditions.com'],['lvds','LVDS','https://linktr.ee/lavie_de_sora'],['cutbyfred','Cut by Fred','https://cutbyfred.com'],['marocmaroc','Maroc Maroc','https://marocmaroc.com'],['advetia','Advetia','https://advetia.fr'],['shes',"She's",'https://www.mercedes-benz.fr'],['blabla','Blabla Studio','https://blablastudio.fr'],['lacj','LACJ','https://lacj.fr'],['ecosphere','Écosphère','https://mecateamcluster.org']];
+const one=cl.map(([f,n,u])=>`<a href="${u}" target="_blank" rel="noopener"><img src="assets/clients/${f}.png" alt="${n}"></a>`).join('');
+$('logos').innerHTML=one+one.replaceAll('<a ','<a tabindex="-1" aria-hidden="true" ');
+
+
+$('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const b=`${$('f-msg').value}\n\n${$('f-nom').value} (${$('f-mail').value})`;
+ location.href=`mailto:marieaure@mabagency.fr?subject=${encodeURIComponent('Demande depuis le site')}&body=${encodeURIComponent(b)}`;
+});
+}
+</script>
+</body>
+</html>
