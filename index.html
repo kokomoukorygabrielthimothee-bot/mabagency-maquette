@@ -15,8 +15,8 @@
 <header>
  <div class="bar">
   <a class="logo" href="#accueil" aria-label="MABAGENCY, accueil"><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></a>
-  <nav aria-label="Menu principal"><a href="#services">LES SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="a-propos.html">À PROPOS</a><a href="tarifs.html">EXTRAIT DE TARIFS</a></nav>
-  <div class="right"><a class="ct" href="#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a></div>
+  <nav id="menu" aria-label="Menu principal"><a href="#services">LES SERVICES</a><a href="#portfolio">PORTFOLIO</a><a href="a-propos.html">À PROPOS</a><a href="tarifs.html">EXTRAIT DE TARIFS</a><a class="mob" href="#contact">CONTACT</a></nav>
+  <div class="right"><a class="ct" href="#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
  </div>
 </header>
 
@@ -128,5 +128,6 @@ $('form').addEventListener('submit',e=>{
 });
 }
 </script>
+<script>{const h=document.querySelector("header"),b=h.querySelector(".burger");b.addEventListener("click",()=>{const o=h.classList.toggle("open");b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu")});h.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>{h.classList.remove("open");b.setAttribute("aria-expanded","false")}))}</script>
 </body>
 </html>

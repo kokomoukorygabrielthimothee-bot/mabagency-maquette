@@ -48,8 +48,8 @@
 <header>
  <div class="bar">
   <a class="logo" href="index.html" aria-label="MABAGENCY, accueil"><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></a>
-  <nav aria-label="Menu principal"><a href="index.html#services">LES SERVICES</a><a href="index.html#portfolio">PORTFOLIO</a><a href="a-propos.html">À PROPOS</a><a class="on" href="tarifs.html" aria-current="page">EXTRAIT DE TARIFS</a></nav>
-  <div class="right"><a class="ct" href="index.html#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a></div>
+  <nav id="menu" aria-label="Menu principal"><a href="index.html#services">LES SERVICES</a><a href="index.html#portfolio">PORTFOLIO</a><a href="a-propos.html">À PROPOS</a><a class="on" href="tarifs.html" aria-current="page">EXTRAIT DE TARIFS</a><a class="mob" href="index.html#contact">CONTACT</a></nav>
+  <div class="right"><a class="ct" href="index.html#contact">CONTACT</a><a class="cta" href="mailto:marieaure.communication@gmail.com?subject=Demande%20de%20devis%20rapide">DEVIS RAPIDE</a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
  </div>
 </header>
 
@@ -124,5 +124,6 @@
  </div>
  <div class="word"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crisp" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.4"/><feComponentTransfer><feFuncA type="linear" slope="7" intercept="-3"/></feComponentTransfer><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 .98 0 0 0 0 .988 0 0 0 1 0"/></filter></svg><img src="assets/site/logo.png" alt="MABAGENCY" width="499" height="63"></div>
 </footer>
+<script>{const h=document.querySelector("header"),b=h.querySelector(".burger");b.addEventListener("click",()=>{const o=h.classList.toggle("open");b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu")});h.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>{h.classList.remove("open");b.setAttribute("aria-expanded","false")}))}</script>
 </body>
 </html>

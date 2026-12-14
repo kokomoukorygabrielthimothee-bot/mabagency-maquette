@@ -26,7 +26,24 @@ header{position:fixed;inset:0 0 auto;z-index:40;background:#fffafcf2;backdrop-fi
 .bar nav a.on{background:var(--g);color:var(--w)}
 .bar .cta{flex:none;background:var(--g);color:var(--w);text-decoration:none;font-weight:600;font-size:15px;border-radius:99px;padding:11px 20px;transition:background .2s,color .2s}
 .bar .cta:hover{background:var(--p);color:var(--g)}
-@media(max-width:900px){.bar{grid-template-columns:auto 1fr;gap:8px 14px}.bar nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;margin:0 -10px}}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--g);background:none;cursor:pointer;place-content:center;gap:6px;padding:0}
+.burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:var(--g);transition:transform .3s}
+header.open .burger{background:var(--g)}
+header.open .burger span{background:var(--w)}
+header.open .burger span:first-child{transform:translateY(4.25px) rotate(45deg)}
+header.open .burger span:last-child{transform:translateY(-4.25px) rotate(-45deg)}
+.bar nav .mob{display:none}
+@media(max-width:900px){
+ .bar{grid-template-columns:1fr auto}
+ .bar .ct{display:none}
+ .burger{display:grid}
+ .bar nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:2px;overflow:visible;background:var(--w);padding:10px var(--pad) 26px;border-bottom:1.5px solid #1d5b3a22;box-shadow:0 30px 40px -30px #1d5b3a55}
+ header.open .bar nav{display:flex}
+ .bar nav a{font-size:24px;font-weight:800;letter-spacing:-.03em;padding:14px 12px;border-radius:14px}
+ .bar nav .mob{display:block}
+}
+@media(max-width:700px){.badge{bottom:auto;top:44%;width:104px}.hero .stk.big{bottom:auto;top:20%}}
+@media(max-width:420px){.bar .cta{padding:10px 14px;font-size:14px}.logo img{height:16px}}
 
 /* hero */
 .hero{padding:0}
@@ -43,7 +60,7 @@ header{position:fixed;inset:0 0 auto;z-index:40;background:#fffafcf2;backdrop-fi
 .hero h1{font-size:clamp(52px,9vw,140px);letter-spacing:-.055em}
 .hero .big{font-size:clamp(28px,4vw,60px);max-width:16ch;margin-top:18px}
 .hero .big em{font-style:normal;color:var(--g2)}
-.badge{position:absolute;right:var(--pad);top:clamp(110px,16vh,150px);z-index:2;width:clamp(110px,11vw,150px);aspect-ratio:1;border-radius:50%;background:var(--p);display:grid;place-items:center;text-decoration:none;transition:transform .3s}
+.badge{position:absolute;right:var(--pad);bottom:clamp(40px,7vh,80px);z-index:2;width:clamp(110px,11vw,150px);aspect-ratio:1;border-radius:50%;background:var(--p);display:grid;place-items:center;text-decoration:none;transition:transform .3s}
 .badge:hover{transform:scale(1.07)}
 .badge svg{width:100%;height:100%;animation:spin 14s linear infinite}
 .badge b{position:absolute;font-size:28px;color:var(--g)}
